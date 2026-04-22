@@ -1,0 +1,101 @@
+﻿Company,Model,Rating,Review_Score_10,Product_Quality_10,Battery_Life,Price_INR,Heating,Speed,Camera_Quality
+Samsung,Galaxy A15,4.3,8.5,8,Good,15000,Low,Average,Average
+Samsung,Galaxy M34,4.4,8.6,8,Excellent,18000,Low,Fast,Good
+Samsung,Galaxy S21 FE,4.5,8.9,9,Good,40000,Medium,Very Fast,Excellent
+Samsung,Galaxy S23,4.7,9.2,9,Good,75000,Low,Ultra Fast,Excellent
+Samsung,Galaxy F54,4.3,8.5,8,Excellent,20000,Low,Fast,Good
+Apple,iPhone 12,4.6,8.9,9,Average,55000,Low,Fast,Very Good
+Apple,iPhone 13,4.8,9.3,9,Good,65000,Low,Very Fast,Excellent
+Apple,iPhone 14,4.7,9.2,9,Good,70000,Low,Very Fast,Excellent
+Apple,iPhone 15,4.8,9.5,10,Excellent,80000,Low,Ultra Fast,Excellent
+Apple,iPhone SE,4.4,8.7,8,Average,45000,Low,Very Fast,Good
+OnePlus,Nord CE 3,4.4,8.6,8,Good,25000,Low,Fast,Good
+OnePlus,Nord 3,4.5,8.8,8,Good,35000,Low,Very Fast,Very Good
+OnePlus,11R,4.6,9,9,Good,40000,Medium,Very Fast,Excellent
+OnePlus,12,4.8,9.4,9,Excellent,65000,Low,Ultra Fast,Excellent
+OnePlus,Nord CE 2 Lite,4.2,8.3,7,Good,20000,Low,Average,Average
+Xiaomi,Redmi Note 12,4.3,8.4,7,Good,18000,Low,Average,Good
+Xiaomi,Redmi Note 13 Pro,4.5,8.9,8,Good,25000,Low,Fast,Very Good
+Xiaomi,Mi 11X,4.4,8.7,8,Average,30000,Medium,Very Fast,Good
+Xiaomi,Redmi 12,4.2,8.2,7,Good,12000,Low,Average,Average
+Xiaomi,Redmi K50i,4.5,8.9,8,Excellent,26000,Medium,Very Fast,Good
+Realme,Narzo 60,4.3,8.3,7,Good,17000,Low,Average,Good
+Realme,11 Pro,4.5,8.8,8,Good,24000,Low,Fast,Very Good
+Realme,GT Neo 3,4.6,9,9,Excellent,30000,Medium,Very Fast,Excellent
+Realme,C55,4.2,8,7,Good,11000,Low,Average,Average
+Realme,GT 2 Pro,4.6,9.1,9,Excellent,35000,Medium,Very Fast,Excellent
+Vivo,V27,4.4,8.6,8,Good,32000,Low,Fast,Very Good
+Vivo,Y100,4.3,8.4,7,Good,25000,Low,Average,Good
+Vivo,X90,4.7,9.2,9,Excellent,60000,Low,Very Fast,Excellent
+Vivo,Y56,4.2,8.1,7,Good,18000,Low,Average,Average
+Vivo,T1,4.3,8.5,8,Good,20000,Low,Fast,Good
+Oppo,Reno 8,4.4,8.7,8,Good,30000,Low,Fast,Very Good
+Oppo,F21 Pro,4.4,8.7,8,Good,25000,Low,Fast,Good
+Oppo,A17k,4.2,8.1,7,Good,14000,Low,Average,Average
+Oppo,Find X6 Pro,4.8,9.5,10,Excellent,70000,Low,Ultra Fast,Excellent
+Oppo,A58,4.2,8,7,Good,14000,Low,Average,Average
+Motorola,Moto G62 5G,4.4,8.6,8,Good,20000,Low,Fast,Good
+Motorola,Edge 20 Fusion,4.5,8.8,8,Good,30000,Low,Very Fast,Very Good
+Motorola,G82 5G,4.4,8.6,8,Good,21000,Low,Fast,Very Good
+Motorola,Edge 30 Neo,4.5,8.9,8,Excellent,35000,Medium,Very Fast,Very Good
+Motorola,E13,4.1,7.8,6,Average,10000,Low,Average,Basic
+Nokia,G21,4.2,8.1,7,Good,14000,Low,Average,Average
+Nokia,X30,4.4,8.6,8,Good,35000,Low,Fast,Good
+Nokia,C32,4.1,7.9,6,Average,9000,Low,Average,Basic
+Nokia,G11,4.2,8,7,Good,12000,Low,Average,Average
+Nokia,XR20,4.5,9,9,Excellent,40000,Low,Fast,Good
+Google,Pixel 6a,4.6,9,9,Good,30000,Low,Fast,Excellent
+Google,Pixel 6 Pro,4.8,9.4,10,Excellent,75000,Low,Ultra Fast,Excellent
+Google,Pixel 7,4.7,9.2,9,Good,50000,Low,Very Fast,Excellent
+Google,Pixel 7a,4.6,9.1,9,Good,40000,Low,Fast,Excellent
+Google,Pixel 8,4.9,9.5,10,Excellent,70000,Low,Ultra Fast,Excellent
+Realme,9 Pro+,4.5,8.9,8,Good,30000,Low,Fast,Very Good
+Realme,10,4.4,8.6,8,Good,20000,Low,Fast,Good
+Realme,GT 2,4.6,9.1,9,Excellent,35000,Medium,Very Fast,Excellent
+Vivo,V25 Pro,4.5,8.9,9,Good,40000,Low,Fast,Very Good
+Vivo,Y76,4.3,8.4,7,Good,18000,Low,Average,Good
+Vivo,X80 Pro,4.8,9.4,10,Excellent,65000,Low,Very Fast,Excellent
+Vivo,T1 Pro,4.4,8.7,8,Good,20000,Low,Fast,Good
+Oppo,Reno 8 Pro,4.5,8.9,8,Good,32000,Low,Fast,Very Good
+Oppo,F21s,4.4,8.7,8,Good,25000,Low,Fast,Good
+Oppo,A17,4.2,8,7,Good,18000,Low,Average,Average
+Oppo,Find X5 Pro,4.8,9.5,10,Excellent,70000,Low,Ultra Fast,Excellent
+Motorola,Moto G73,4.4,8.6,8,Good,20000,Low,Fast,Good
+Motorola,Edge 40,4.6,9,9,Excellent,35000,Low,Very Fast,Very Good
+Motorola,Moto G32,4.3,8.3,7,Good,15000,Low,Average,Average
+Motorola,Edge 30,4.5,8.9,8,Excellent,30000,Low,Very Fast,Very Good
+Motorola,E7 Power,4.1,7.8,6,Average,10000,Low,Average,Basic
+Nokia,G60 5G,4.3,8.4,7,Good,22000,Low,Average,Good
+Nokia,X20 5G,4.4,8.6,8,Good,25000,Low,Fast,Good
+Nokia,G42 5G,4.3,8.3,7,Good,16000,Low,Average,Good
+Nokia,C21 Plus,4.2,8,7,Average,12000,Low,Average,Average
+Nokia,X10 5G,4.4,8.6,8,Good,23000,Low,Fast,Good
+Google,Pixel 3a,4.2,8,7,Average,20000,Low,Fast,Very Good
+Google,Pixel 4,4.5,8.8,8,Good,35000,Low,Fast,Excellent
+Google,Pixel 5,4.6,9,9,Good,40000,Low,Very Fast,Excellent
+Google,Pixel 6 Pro,4.8,9.5,10,Excellent,75000,Low,Ultra Fast,Excellent
+Google,Pixel 7a,4.7,9.2,9,Good,45000,Low,Very Fast,Excellent
+Samsung,Galaxy A34,4.4,8.7,8,Good,28000,Low,Fast,Very Good
+Samsung,Galaxy M14,4.3,8.4,7,Excellent,14000,Low,Average,Good
+Samsung,Galaxy S22,4.6,9.1,9,Good,60000,Medium,Very Fast,Excellent
+Samsung,Galaxy A54,4.5,8.9,8,Good,35000,Low,Fast,Very Good
+Samsung,Galaxy Z Flip 5,4.7,9.3,9,Excellent,90000,Medium,Very Fast,Excellent
+Apple,iPhone 11,4.5,8.8,8,Good,50000,Low,Fast,Very Good
+Apple,iPhone XR,4.4,8.7,8,Good,45000,Low,Fast,Good
+Apple,iPhone 13 Mini,4.7,9.2,9,Good,65000,Low,Very Fast,Excellent
+Apple,iPhone 14 Plus,4.7,9.1,9,Good,75000,Low,Very Fast,Excellent
+Apple,iPhone 15 Pro,4.9,9.5,10,Excellent,130000,Low,Ultra Fast,Excellent
+OnePlus,Nord CE 4,4.4,8.7,8,Good,27000,Low,Fast,Good
+OnePlus,Nord 2T,4.5,8.9,8,Good,30000,Low,Fast,Very Good
+OnePlus,10 Pro,4.6,9.1,9,Good,55000,Medium,Very Fast,Excellent
+OnePlus,9,4.5,8.8,8,Good,45000,Medium,Very Fast,Very Good
+OnePlus,Nord N20,4.3,8.4,7,Good,20000,Low,Average,Good
+Xiaomi,Redmi Note 11,4.3,8.4,7,Good,16000,Low,Average,Good
+Xiaomi,Redmi Note 10 Pro,4.4,8.7,8,Good,18000,Low,Fast,Very Good
+Xiaomi,11 Lite NE,4.4,8.8,8,Average,25000,Low,Fast,Very Good
+Xiaomi,Redmi A2,4.1,7.9,6,Average,8000,Low,Average,Basic
+Xiaomi,Poco X5 Pro,4.5,9,8,Good,23000,Medium,Very Fast,Very Good
+Samsung Galaxy M53 4.4 8.7 8 Good 25000 Low Fast Very Good,,4.4,7.8,8,Good,25000,Low,Fast,Very Good
+Apple,Iphone 13 promax,4.8,9.4,10,Excellent,95000,Low,Ultra Fast,Excellent
+OnePlus,11,4.7,9.2,9,Good,60000,Low,Very Fast,Excellent
+Xiaomi,Redmi ,4.5,8.9,9,Good,28000,Medium,Fast,Very Good

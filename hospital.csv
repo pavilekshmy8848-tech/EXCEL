@@ -1,0 +1,101 @@
+﻿Hospital_Name,City,State,Department,Doctor_Name,Patient_ID,Age,Gender,Disease,Treatment_Cost,Bed_Type,Billing_Status,Outcome
+Apollo Hospital,Calicut,Kerala,Cardiology,Dr. Ramesh,P021,66,Male,Heart Attack,88000,ICU,Paid,Stable
+Aster MIMS,Calicut,Kerala,Neurology,Dr. Priya,P022,47,Female,Stroke,62000,Private,Pending,Stable
+Fortis Hospital,Kochi,Kerala,Orthopedics,Dr. Arjun,P023,32,Male,Fracture,34000,General,Paid,Recovered
+Baby Memorial Hospital,Calicut,Kerala,Pediatrics,Dr. Anitha,P024,6,Female,Fever,11000,General,Paid,Recovered
+Amrita Hospital,Kochi,Kerala,Cardiology,Dr. Suresh,P025,60,Male,Heart Disease,92000,ICU,Pending,Stable
+KIMS Hospital,Trivandrum,Kerala,Neurology,Dr. Meera,P026,42,Female,Migraine,27000,Private,Paid,Recovered
+Lakeshore Hospital,Kochi,Kerala,Oncology,Dr. John,P027,62,Male,Cancer,155000,ICU,Pending,Critical
+VPS Lakeshore,Calicut,Kerala,Orthopedics,Dr. Rahul,P028,36,Male,Knee Injury,42000,Private,Paid,Recovered
+ESI Hospital,Calicut,Kerala,General Medicine,Dr. Nisha,P029,52,Female,Diabetes,21000,General,Paid,Stable
+Malabar Hospital,Calicut,Kerala,Cardiology,Dr. Vinod,P030,72,Male,Heart Failure,98000,ICU,Pending,Critical
+Apollo Hospital,Calicut,Kerala,Neurology,Dr. Ramesh,P031,56,Male,Epilepsy,52000,Private,Paid,Recovered
+Aster MIMS,Calicut,Kerala,Cardiology,Dr. Priya,P032,64,Female,Arrhythmia,80000,ICU,Pending,Stable
+Fortis Hospital,Kochi,Kerala,Orthopedics,Dr. Arjun,P033,29,Male,Fracture,33000,General,Paid,Recovered
+Baby Memorial Hospital,Calicut,Kerala,Pediatrics,Dr. Anitha,P034,4,Female,Infection,10500,General,Paid,Recovered
+Amrita Hospital,Kochi,Kerala,Oncology,Dr. Suresh,P035,67,Male,Cancer,165000,ICU,Pending,Critical
+KIMS Hospital,Trivandrum,Kerala,Cardiology,Dr. Meera,P036,50,Female,Heart Disease,88000,ICU,Paid,Stable
+Lakeshore Hospital,Kochi,Kerala,Neurology,Dr. John,P037,53,Male,Stroke,67000,Private,Paid,Recovered
+VPS Lakeshore,Calicut,Kerala,General Medicine,Dr. Rahul,P038,41,Male,Flu,16000,General,Paid,Recovered
+ESI Hospital,Calicut,Kerala,Orthopedics,Dr. Nisha,P039,46,Female,Back Pain,23000,Private,Pending,Stable
+Malabar Hospital,Calicut,Kerala,Neurology,Dr. Vinod,P040,69,Male,Stroke,74000,ICU,Pending,Critical
+Apollo Hospital,Calicut,Kerala,Cardiology,Dr. Ramesh,P041,67,Male,Heart Attack,89000,ICU,Paid,Stable
+Aster MIMS,Calicut,Kerala,Neurology,Dr. Priya,P042,48,Female,Stroke,63000,Private,Pending,Stable
+Fortis Hospital,Kochi,Kerala,Orthopedics,Dr. Arjun,P043,33,Male,Fracture,35000,General,Paid,Recovered
+Baby Memorial Hospital,Calicut,Kerala,Pediatrics,Dr. Anitha,P044,7,Female,Fever,11500,General,Paid,Recovered
+Amrita Hospital,Kochi,Kerala,Cardiology,Dr. Suresh,P045,61,Male,Heart Disease,93000,ICU,Pending,Stable
+KIMS Hospital,Trivandrum,Kerala,Neurology,Dr. Meera,P046,43,Female,Migraine,28000,Private,Paid,Recovered
+Lakeshore Hospital,Kochi,Kerala,Oncology,Dr. John,P047,63,Male,Cancer,158000,ICU,Pending,Critical
+VPS Lakeshore,Calicut,Kerala,Orthopedics,Dr. Rahul,P048,37,Male,Knee Injury,43000,Private,Paid,Recovered
+ESI Hospital,Calicut,Kerala,General Medicine,Dr. Nisha,P049,54,Female,Diabetes,22000,General,Paid,Stable
+Malabar Hospital,Calicut,Kerala,Cardiology,Dr. Vinod,P050,73,Male,Heart Failure,99000,ICU,Pending,Critical
+Medanta Hospital,Gurgaon,Haryana,Cardiology,Dr. A Sharma,P051,58,Male,Heart Attack,120000,ICU,Pending,Stable
+AIIMS Hospital,Delhi,Delhi,Neurology,Dr. R Gupta,P052,47,Female,Stroke,90000,ICU,Paid,Recovered
+Max Hospital,Delhi,Delhi,Orthopedics,Dr. S Mehta,P053,33,Male,Fracture,45000,General,Paid,Recovered
+Manipal Hospital,Bangalore,Karnataka,Cardiology,Dr. N Rao,P054,62,Male,Heart Disease,110000,ICU,Pending,Stable
+Narayana Health,Bangalore,Karnataka,Oncology,Dr. K Iyer,P055,55,Female,Cancer,180000,ICU,Pending,Critical
+Apollo Hospital,Bangalore,Karnataka,Neurology,Dr. P Kumar,P056,44,Male,Migraine,50000,Private,Paid,Recovered
+Fortis Hospital,Mumbai,Maharashtra,Cardiology,Dr. V Patel,P057,67,Male,Heart Failure,130000,ICU,Pending,Critical
+Lilavati Hospital,Mumbai,Maharashtra,Orthopedics,Dr. R Shah,P058,36,Female,Knee Injury,60000,Private,Paid,Recovered
+Kokilaben Hospital,Mumbai,Maharashtra,Neurology,Dr. A Desai,P059,50,Male,Stroke,95000,ICU,Paid,Stable
+Hinduja Hospital,Mumbai,Maharashtra,General Medicine,Dr. M Rao,P060,42,Female,Fever,30000,General,Paid,Recovered
+CMC Hospital,Vellore,Tamil Nadu,Cardiology,Dr. S Thomas,P061,59,Male,Heart Attack,115000,ICU,Pending,Stable
+Apollo Hospital,Chennai,Tamil Nadu,Orthopedics,Dr. R Kumar,P062,31,Male,Fracture,42000,General,Paid,Recovered
+MIOT Hospital,Chennai,Tamil Nadu,Neurology,Dr. J Paul,P063,48,Female,Stroke,88000,ICU,Paid,Stable
+SRM Hospital,Chennai,Tamil Nadu,Cardiology,Dr. S Nair,P064,60,Male,Heart Disease,105000,ICU,Pending,Stable
+Kauvery Hospital,Chennai,Tamil Nadu,Oncology,Dr. L Joseph,P065,57,Female,Cancer,170000,ICU,Pending,Critical
+Yashoda Hospital,Hyderabad,Telangana,Neurology,Dr. K Reddy,P066,45,Male,Migraine,52000,Private,Paid,Recovered
+AIG Hospital,Hyderabad,Telangana,Cardiology,Dr. V Rao,P067,63,Female,Heart Disease,125000,ICU,Pending,Stable
+Care Hospital,Hyderabad,Telangana,Orthopedics,Dr. S Iyer,P068,38,Male,Fracture,48000,General,Paid,Recovered
+Global Hospital,Hyderabad,Telangana,Oncology,Dr. M Khan,P069,52,Female,Cancer,175000,ICU,Pending,Critical
+Rainbow Hospital,Hyderabad,Telangana,Pediatrics,Dr. N Singh,P070,6,Male,Fever,15000,General,Paid,Recovered
+Fortis Escorts,Jaipur,Rajasthan,Cardiology,Dr. V Jain,P071,60,Male,Heart Attack,118000,ICU,Pending,Stable
+Sawai Man Singh Hospital,Jaipur,Rajasthan,Neurology,Dr. A Singh,P072,46,Female,Stroke,85000,ICU,Paid,Recovered
+SMS Hospital,Jaipur,Rajasthan,Orthopedics,Dr. R Sharma,P073,34,Male,Fracture,40000,General,Paid,Recovered
+PGIMER,Chandigarh,Punjab,Cardiology,Dr. S Kaur,P074,65,Female,Heart Disease,125000,ICU,Pending,Stable
+GMCH,Chandigarh,Punjab,Neurology,Dr. M Gill,P075,49,Male,Migraine,55000,Private,Paid,Recovered
+Dayanand Hospital,Ludhiana,Punjab,Oncology,Dr. A Bedi,P076,58,Male,Cancer,160000,ICU,Pending,Critical
+Christian Medical College,Ludhiana,Punjab,General Medicine,Dr. N Singh,P077,40,Female,Fever,22000,General,Paid,Recovered
+Hiranandani Hospital,Powai,Mumbai,Cardiology,Dr. P Mehta,P078,62,Male,Heart Failure,140000,ICU,Pending,Critical
+SevenHills Hospital,Mumbai,Maharashtra,Orthopedics,Dr. R Desai,P079,37,Female,Knee Injury,62000,Private,Paid,Recovered
+Wockhardt Hospital,Mumbai,Maharashtra,Neurology,Dr. V Patel,P080,52,Male,Stroke,97000,ICU,Paid,Stable
+Tata Memorial Hospital,Mumbai,Maharashtra,Oncology,Dr. S Nair,P081,55,Female,Cancer,185000,ICU,Pending,Critical
+Ruby Hall Clinic,Pune,Maharashtra,Cardiology,Dr. A Kulkarni,P082,63,Male,Heart Attack,130000,ICU,Pending,Stable
+Jehangir Hospital,Pune,Maharashtra,Neurology,Dr. M Joshi,P083,48,Female,Migraine,50000,Private,Paid,Recovered
+Sassoon Hospital,Pune,Maharashtra,Orthopedics,Dr. R Patil,P084,29,Male,Fracture,38000,General,Paid,Recovered
+Aditya Birla Hospital,Pune,Maharashtra,Cardiology,Dr. S Kulkarni,P085,67,Male,Heart Disease,120000,ICU,Pending,Stable
+HCG Cancer Centre,Bangalore,Karnataka,Oncology,Dr. K Rao,P086,56,Female,Cancer,190000,ICU,Pending,Critical
+Columbia Asia,Bangalore,Karnataka,Neurology,Dr. R Kumar,P087,44,Male,Stroke,88000,ICU,Paid,Recovered
+Sparsh Hospital,Bangalore,Karnataka,Orthopedics,Dr. A Iyer,P088,35,Female,Back Pain,45000,Private,Paid,Recovered
+St John’s Hospital,Bangalore,Karnataka,General Medicine,Dr. M Thomas,P089,50,Male,Diabetes,25000,General,Paid,Stable
+BGS Gleneagles,Bangalore,Karnataka,Cardiology,Dr. V Rao,P090,64,Female,Heart Attack,135000,ICU,Pending,Stable
+Rajiv Gandhi Hospital,Delhi,Delhi,Neurology,Dr. S Gupta,P091,47,Male,Stroke,92000,ICU,Paid,Recovered
+Safdarjung Hospital,Delhi,Delhi,Orthopedics,Dr. A Sharma,P092,33,Female,Fracture,42000,General,Paid,Recovered
+BLK Hospital,Delhi,Delhi,Cardiology,Dr. R Mehta,P093,66,Male,Heart Disease,125000,ICU,Pending,Stable
+Max Smart Hospital,Delhi,Delhi,Oncology,Dr. K Jain,P094,59,Female,Cancer,195000,ICU,Pending,Critical
+AIIMS Trauma Centre,Delhi,Delhi,General Medicine,Dr. N Singh,P095,41,Male,Fever,28000,General,Paid,Recovered
+Medanta Gurgaon,Gurgaon,Haryana,Cardiology,Dr. V Kapoor,P096,60,Male,Heart Attack,145000,ICU,Pending,Stable
+Artemis Hospital,Gurgaon,Haryana,Neurology,Dr. P Verma,P097,49,Female,Migraine,60000,Private,Paid,Recovered
+Columbia Asia,Gurgaon,Haryana,Orthopedics,Dr. S Bansal,P098,38,Male,Fracture,47000,General,Paid,Recovered
+Fortis Noida,Noida,Uttar Pradesh,Cardiology,Dr. R Yadav,P099,65,Male,Heart Failure,150000,ICU,Pending,Critical
+Jaypee Hospital,Noida,Uttar Pradesh,Neurology,Dr. A Gupta,P100,46,Female,Stroke,90000,ICU,Paid,Stable
+Amrita Kochi,Kochi,Kerala,Orthopedics,Dr. S Menon,P101,31,Male,Knee Injury,42000,Private,Paid,Recovered
+Aster Kochi,Kochi,Kerala,Cardiology,Dr. R Nair,P102,62,Female,Heart Disease,130000,ICU,Pending,Stable
+Lakeshore Kochi,Kochi,Kerala,Oncology,Dr. J Thomas,P103,57,Male,Cancer,200000,ICU,Pending,Critical
+Baby Memorial Calicut,Calicut,Kerala,Pediatrics,Dr. A Anil,P104,4,Female,Fever,12000,General,Paid,Recovered
+ESI Calicut,Calicut,Kerala,General Medicine,Dr. N Nair,P105,53,Male,Diabetes,23000,General,Paid,Stable
+VPS Calicut,Calicut,Kerala,Neurology,Dr. R Rahul,P106,45,Female,Stroke,88000,ICU,Paid,Recovered
+Malabar Hospital,Calicut,Kerala,Cardiology,Dr. V Vinod,P107,70,Male,Heart Failure,140000,ICU,Pending,Critical
+KIMS Trivandrum,Trivandrum,Kerala,Orthopedics,Dr. M Meera,P108,39,Female,Fracture,39000,General,Paid,Recovered
+Lourdes Hospital,Kochi,Kerala,Neurology,Dr. S Paul,P109,52,Male,Migraine,52000,Private,Paid,Recovered
+Caritas Hospital,Kottayam,Kerala,Cardiology,Dr. R Jose,P110,63,Female,Heart Attack,132000,ICU,Pending,Stable
+Metro Hospital,Faridabad,Haryana,Cardiology,Dr. A Verma,P111,61,Male,Heart Attack,128000,ICU,Pending,Stable
+NIMHANS,Bangalore,Karnataka,Neurology,Dr. S Rao,P112,43,Female,Epilepsy,75000,ICU,Paid,Recovered
+Ruby General Hospital,Kolkata,West Bengal,Orthopedics,Dr. R Das,P113,35,Male,Fracture,42000,General,Paid,Recovered
+AMRI Hospital,Kolkata,West Bengal,Oncology,Dr. M Sen,P114,58,Female,Cancer,175000,ICU,Pending,Critical
+Fortis Anandapur,Kolkata,West Bengal,Cardiology,Dr. P Chatterjee,P115,66,Male,Heart Failure,140000,ICU,Pending,Stable
+Kokilaben Dhirubhai Ambani Hospital,Mumbai,Maharashtra,Neurology,Dr. A Shah,P116,50,Male,Stroke,98000,ICU,Paid,Recovered
+Hinduja Hospital,Mumbai,Maharashtra,Orthopedics,Dr. R Iyer,P117,32,Female,Knee Injury,61000,Private,Paid,Recovered
+Apollo Spectra,Chennai,Tamil Nadu,General Medicine,Dr. S Kumar,P118,41,Male,Fever,28000,General,Paid,Recovered
+MIOT International,Chennai,Tamil Nadu,Cardiology,Dr. J Paul,P119,64,Female,Heart Disease,135000,ICU,Pending,Stable
+Yashoda Secunderabad,Hyderabad,Telangana,Oncology,Dr. V Reddy,P120,56,Male,Cancer,190000,ICU,Pending,Critical

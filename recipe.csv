@@ -1,0 +1,151 @@
+﻿Dish,Category,Rating,Difficulty,Price,Calories,HealthyRating,OverallRating,CookingTime,Protein
+Butter Chicken,1,10,2,350,490,6,8.7,60,35
+Paneer Tikka,1,10,2,300,300,8,9,45,20
+Masala Dosa,1,6,2,120,350,7,7.5,40,8
+Chole Bhature,1,8,2,180,600,5,7.2,50,15
+Biryani,1,10,5,400,700,6,8.8,90,25
+Palak Paneer,1,8,5,250,350,7,8,50,18
+Samosa,1,6,2,50,250,4,6.2,30,5
+Dal Makhani,1,10,9,320,450,6,8.5,80,15
+Hyderabadi Biryani,1,10,9,450,750,6,8.9,100,28
+Chicken Tikka Masala,1,10,9,380,500,6,8.6,70,30
+Rogan Josh,1,10,9,420,550,6,8.5,90,32
+Jeera Rice,1,8,2,150,300,7,7.8,25,5
+Tandoori Roti,1,8,2,40,120,8,8.2,30,3
+Stuffed Paratha,1,8,5,100,350,6,7.6,35,7
+Kadhi Pakora,1,6,2,160,300,6,7,45,8
+Poha,1,4,2,80,250,8,7.5,20,6
+Upma,1,8,5,90,270,8,8.2,25,7
+Pav Bhaji,1,8,3,150,400,6,7.8,40,10
+Kolkata Biryani,1,10,9,420,720,6,8.7,95,28
+Vegetable Pulao,1,8,5,200,350,7,8,40,8
+Idli Sambar,1,8,5,100,200,9,8.8,30,7
+Vada Pav,1,8,5,60,300,5,7,20,6
+Dhokla,2,10,2,80,160,9,9,25,6
+Khandvi,2,8,5,90,180,9,8.8,35,5
+Pani Puri,2,8,5,50,200,5,7.2,15,3
+Rajma Chawal,2,8,9,180,500,7,8.2,50,15
+Lemon Rice,2,10,2,120,300,7,8.5,20,5
+Bisibele Bath,2,8,9,160,400,7,8,60,12
+Curd Rice,2,8,5,100,250,8,8.3,15,6
+Appam with Stew,2,8,9,220,350,7,8.1,50,12
+Fish Curry,2,8,5,300,350,8,8.5,45,25
+Malabar Parotta,2,6,9,120,400,5,6.8,60,8
+Chettinad Chicken,2,6,9,350,450,6,7.2,70,32
+Gatte ki Sabzi,2,6,9,180,300,6,7,50,10
+Aloo Gobi,2,6,5,140,200,8,7.8,40,5
+Baingan Bharta,2,8,5,160,180,9,8.6,45,4
+Undhiyu,2,8,9,220,350,8,8.4,90,12
+Misal Pav,2,6,5,120,350,6,7.2,35,10
+Laal Maas,2,8,9,400,600,5,7.5,90,35
+Kosha Mangsho,2,6,9,420,650,5,7.2,90,32
+Gulab Jamun,3,10,10,120,300,3,7.5,60,5
+Jalebi,3,6,10,100,350,3,6.8,50,4
+Rasgulla,3,10,10,150,200,5,8,45,6
+Rasmalai,3,8,10,180,250,5,7.8,50,8
+Kaju Katli,3,10,10,300,450,4,7.8,70,6
+Mysore Pak,3,10,10,200,500,3,7.5,60,5
+Ladoo,3,8,10,150,400,4,7.2,50,5
+Barfi,3,10,10,180,420,4,7.6,60,6
+Peda,3,10,10,160,350,4,7.5,50,5
+Shrikhand,3,10,10,170,300,5,7.9,40,6
+Filter Coffee,4,8,5,80,100,7,7.8,10,2
+Masala Chai,4,8,10,50,120,6,7.5,10,2
+Lassi,4,8,10,90,200,7,8,10,4
+Buttermilk,4,10,10,40,80,9,9.2,5,3
+Sugarcane Juice,4,6,5,60,180,6,7.2,5,1
+Thali Meal,5,10,5,500,800,7,9,90,25
+Mini Thali,5,10,5,300,600,7,8.8,60,20
+Street Food Combo,5,8,10,200,700,5,7.5,50,15
+Festival Sweets Box,5,8,10,600,900,4,7.2,120,10
+South Indian Thali,5,10,10,450,750,8,9.2,90,22
+North Indian Thali,5,8,10,480,850,6,8.5,90,25
+Rajasthani Thali,5,10,5,520,900,6,8.8,90,28
+Gujarati Thali,5,10,5,500,750,8,9.1,80,20
+Bengali Thali,5,10,2,450,700,7,8.7,80,22
+Kerala Sadya,5,10,5,600,700,9,9.5,100,25
+Andhra Meals,5,10,2,350,650,7,8.8,90,22
+Chettinad Meals,5,8,5,400,700,7,8.5,90,25
+Kashmiri Wazwan,5,10,2,800,1000,6,9,120,40
+Goan Fish Thali,5,8,5,450,650,8,8.9,80,28
+Coastal Seafood Platter,5,8,5,700,800,8,9,100,35
+Aloo Paratha,1,8,3,120,320,6,7.8,30,7
+Paneer Butter Masala,1,10,5,320,450,6,8.6,50,20
+Matar Paneer,1,8,4,250,350,7,8,45,18
+Chicken Curry,1,9,5,300,400,7,8.5,50,28
+Egg Curry,1,8,4,220,300,7,8,35,14
+Vegetable Kurma,2,8,5,240,320,8,8.3,45,10
+Tomato Rice,2,7,3,130,280,7,7.8,25,6
+Tamarind Rice,2,7,3,140,300,7,7.9,25,6
+Coconut Rice,2,7,4,150,320,6,7.6,30,5
+Vegetable Upma,2,8,3,110,250,8,8.2,25,7
+Medu Vada,2,7,5,90,300,5,7.2,30,7
+Rava Dosa,1,7,4,130,300,6,7.5,25,6
+Onion Uttapam,1,7,4,140,280,7,7.8,30,6
+Plain Dosa,1,7,2,100,250,8,8,20,5
+Set Dosa,1,8,3,120,270,8,8.2,25,5
+Chicken 65,2,8,6,280,450,5,7.8,45,28
+Fish Fry,2,8,5,300,350,7,8.2,40,25
+Prawn Curry,2,9,6,350,400,8,8.7,50,28
+Mutton Curry,2,9,7,400,550,6,8.3,60,32
+Keema Masala,2,8,6,320,500,6,8,50,30
+Vegetable Samosa,1,6,3,40,200,5,6.5,25,4
+Bread Pakora,1,6,3,60,300,4,6.5,30,5
+Mirchi Bajji,1,7,3,50,250,5,7,25,4
+Onion Pakoda,1,7,3,70,280,5,7.2,25,4
+Aloo Tikki,1,7,3,80,250,6,7.5,25,5
+Sev Puri,2,7,3,60,220,5,7,20,4
+Bhel Puri,2,8,2,70,180,7,7.8,20,3
+Ragda Pattice,2,8,4,120,300,6,7.8,35,8
+Dahi Puri,2,8,3,90,250,6,7.9,25,6
+Frankie Roll,1,8,4,150,350,6,8,35,10
+Kulfi,3,8,6,120,300,5,7.8,15,6
+Falooda,3,8,6,150,400,5,7.9,20,5
+Ice Cream,3,7,5,100,250,5,7.5,10,4
+Chocolate Barfi,3,8,6,200,450,4,7.8,40,6
+Coconut Ladoo,3,8,6,180,400,5,7.8,30,5
+Milk Cake,3,8,6,220,420,4,7.6,40,6
+Halwa,3,8,6,180,450,4,7.5,35,5
+Carrot Halwa,3,9,6,200,400,6,8.2,40,6
+Moong Dal Halwa,3,9,7,250,500,5,8,50,15
+Badam Milk,4,8,5,120,250,7,8,10,6
+Cold Coffee,4,7,5,150,300,6,7.8,15,6
+Fruit Juice,4,9,2,100,150,9,9,5,2
+Smoothie,4,9,3,180,200,9,9.2,10,5
+Green Tea,4,10,1,80,50,10,9.5,5,0
+Herbal Tea,4,9,1,90,40,10,9.4,5,0
+Combo Meal Veg,5,9,5,300,700,7,8.8,60,22
+Combo Meal NonVeg,5,9,6,400,850,6,8.7,70,28
+Buffet Meal,5,10,7,600,1000,6,9,120,35
+Family Pack Meal,5,9,6,800,1200,6,9.1,120,40
+Lunch Box Meal,5,8,4,200,600,7,8.2,40,20
+Dinner Combo,5,9,5,350,750,7,8.8,60,25
+Office Meal,5,8,3,180,500,8,8.5,45,22
+Healthy Meal Bowl,5,10,3,250,400,9,9.3,30,20
+Diet Thali,5,10,3,300,450,9,9.4,35,22
+Protein Meal,5,10,4,350,500,9,9.5,40,35
+Street Meal Combo,5,7,5,150,700,5,7.5,30,15
+Kids Meal,5,7,2,120,400,7,7.8,25,12
+Senior Citizen Meal,5,8,2,140,350,9,8.8,20,12
+Festival Special Meal,5,10,6,500,900,6,9,60,25
+Wedding Feast,5,10,8,1000,1200,6,9.5,120,40
+Banana Chips,2,7,3,100,300,5,7.2,15,2
+Jackfruit Chips,2,7,3,120,280,6,7.5,20,2
+Kerala Fish Fry,2,9,5,350,400,8,8.8,40,25
+Beef Fry Kerala,2,9,6,400,600,6,8.5,60,30
+Appam Egg Roast,2,9,5,250,400,8,8.7,45,15
+Puttu Kadala Curry,2,9,4,180,350,9,9,35,12
+Idiyappam Curry,2,9,4,200,300,9,9.1,35,10
+Thalassery Biryani,1,10,6,450,700,7,9,90,28
+Kozhikode Halwa,3,9,6,200,450,4,7.8,50,6
+Unniyappam,3,8,5,150,300,6,8,35,5
+Pathiri Chicken Curry,2,9,5,300,450,8,8.8,50,28
+Malabar Fish Curry,2,9,5,320,350,9,9,45,25
+Kerala Sadya Deluxe,5,10,5,700,800,9,9.6,120,28
+Vegetarian Sadya,5,10,4,500,700,10,9.7,100,25
+Spicy Andhra Biryani,1,10,7,420,750,6,8.9,90,28
+Hyderabadi Haleem,1,10,8,350,600,7,9,80,30
+Nihari,1,9,8,400,650,6,8.7,90,35
+Shawarma,1,8,4,150,400,6,8,25,20
+Grilled Chicken,1,9,3,250,300,9,9.2,40,32
+Paneer Salad,1,9,2,200,250,10,9.5,20,15

@@ -1,0 +1,205 @@
+﻿Trip_ID,Pickup_Time,Dropoff_Time,Pickup_Location,Dropoff_Location,Distance_km,Fare_Amount,Payment_Type,Ride_Type
+1,08:00,08:20,Beach,Mavoor Road,5.2,150,UPI,Mini
+2,08:10,08:35,Palayam,Station,6.1,170,Cash,Auto
+3,08:20,08:50,Medical College,Thondayad,7.5,210,Card,Mini
+4,08:30,09:00,Mavoor Road,Hilite Mall,8.2,230,UPI,Prime
+5,08:40,09:05,Kottuli,Beach,6,160,Cash,Mini
+6,08:50,09:25,Ramanattukara,Airport,18,480,Card,Prime
+7,09:00,09:20,Thondayad,Palazhi,4.5,120,UPI,Auto
+8,09:10,09:40,Palazhi,Medical College,7,190,Cash,Mini
+9,09:20,09:45,Beach,Kottuli,5.5,150,UPI,Mini
+10,09:30,10:00,Mavoor Road,Ramanattukara,12,320,Card,Prime
+11,09:40,10:05,Palayam,Thondayad,6.2,170,UPI,Mini
+12,09:50,10:20,Medical College,Palazhi,7.8,210,Cash,Mini
+13,10:00,10:25,Beach,Station,5,140,Card,Auto
+14,10:10,10:40,Kottuli,Hilite Mall,8.5,240,UPI,Prime
+15,10:20,10:50,Palazhi,Ramanattukara,10.2,280,Cash,Mini
+16,10:30,11:00,Thondayad,Airport,17.5,460,Card,Prime
+17,10:40,11:05,Beach,Palayam,5.3,150,UPI,Mini
+18,10:50,11:15,Mavoor Road,Medical College,6.5,180,Cash,Mini
+19,11:00,11:25,Station,Kottuli,5.8,160,Card,Auto
+20,11:10,11:40,Hilite Mall,Palazhi,7.5,200,UPI,Mini
+21,11:20,11:50,Ramanattukara,Beach,12,310,Cash,Prime
+22,11:30,12:00,Airport,Mavoor Road,18.5,500,Card,Prime
+23,11:40,12:05,Palayam,Beach,5.2,145,UPI,Mini
+24,11:50,12:20,Medical College,Kottuli,6.8,185,Cash,Mini
+25,12:00,12:25,Thondayad,Station,5.9,160,Card,Auto
+26,12:10,12:40,Palazhi,Hilite Mall,7.2,195,UPI,Mini
+27,12:20,12:50,Beach,Ramanattukara,11.5,300,Cash,Prime
+28,12:30,13:00,Mavoor Road,Airport,17.8,470,Card,Prime
+29,12:40,13:05,Kottuli,Palayam,5.7,155,UPI,Mini
+30,12:50,13:20,Station,Medical College,6.9,185,Cash,Mini
+31,13:00,13:25,Hilite Mall,Beach,8,220,Card,Prime
+32,13:10,13:35,Ramanattukara,Palazhi,10.5,280,UPI,Mini
+33,13:20,13:50,Airport,Thondayad,17,450,Cash,Prime
+34,13:30,14:00,Palayam,Mavoor Road,6,165,Card,Mini
+35,13:40,14:05,Medical College,Station,6.3,175,UPI,Auto
+36,13:50,14:20,Beach,Hilite Mall,8.4,230,Cash,Prime
+37,14:00,14:30,Kottuli,Ramanattukara,11.8,310,Card,Mini
+38,14:10,14:35,Thondayad,Beach,5.4,150,UPI,Mini
+39,14:20,14:50,Palazhi,Airport,16.5,440,Cash,Prime
+40,14:30,15:00,Station,Palayam,5.6,155,Card,Auto
+41,14:40,15:10,Hilite Mall,Medical College,7.7,210,UPI,Mini
+42,14:50,15:20,Ramanattukara,Kottuli,11.2,300,Cash,Mini
+43,15:00,15:30,Airport,Beach,18.2,490,Card,Prime
+44,15:10,15:35,Palayam,Thondayad,6.1,170,UPI,Mini
+45,15:20,15:50,Medical College,Palazhi,7.4,200,Cash,Mini
+46,15:30,16:00,Beach,Station,5.3,150,Card,Auto
+47,15:40,16:10,Mavoor Road,Hilite Mall,8.3,230,UPI,Prime
+48,15:50,16:20,Kottuli,Airport,17,460,Cash,Prime
+49,16:00,16:25,Thondayad,Beach,5.2,145,Card,Mini
+50,16:10,16:40,Palazhi,Ramanattukara,10,270,UPI,Mini
+51,16:20,16:50,Station,Medical College,6.7,180,Cash,Mini
+52,16:30,17:00,Hilite Mall,Palayam,7.9,215,Card,Mini
+53,16:40,17:10,Ramanattukara,Airport,17.5,470,UPI,Prime
+54,16:50,17:20,Airport,Kottuli,18,480,Cash,Prime
+55,17:00,17:30,Beach,Mavoor Road,5.4,150,Card,Mini
+56,17:10,17:40,Palayam,Station,6.2,170,UPI,Auto
+57,17:20,17:50,Medical College,Thondayad,7.3,200,Cash,Mini
+58,17:30,18:00,Mavoor Road,Hilite Mall,8.1,225,Card,Prime
+59,17:40,18:10,Kottuli,Beach,6,160,UPI,Mini
+60,17:50,18:20,Ramanattukara,Airport,18.3,490,Cash,Prime
+61,18:00,18:25,Thondayad,Palazhi,5.1,145,Card,Auto
+62,18:10,18:40,Palazhi,Medical College,7.6,210,UPI,Mini
+63,18:20,18:50,Beach,Kottuli,5.8,155,Cash,Mini
+64,18:30,19:00,Mavoor Road,Ramanattukara,12.2,330,Card,Prime
+65,18:40,19:10,Palayam,Thondayad,6.4,175,UPI,Mini
+66,18:50,19:20,Medical College,Palazhi,7.1,205,Cash,Mini
+67,19:00,19:25,Thondayad,Station,5.7,160,Card,Auto
+68,19:10,19:40,Palazhi,Hilite Mall,7.4,215,UPI,Mini
+69,19:20,19:50,Beach,Ramanattukara,11.3,300,Cash,Prime
+70,19:30,20:00,Mavoor Road,Airport,17.2,470,Card,Prime
+71,19:40,20:05,Kottuli,Palayam,5.6,155,UPI,Mini
+72,19:50,20:20,Station,Medical College,6.8,185,Cash,Mini
+73,20:00,20:30,Hilite Mall,Beach,8.2,230,Card,Prime
+74,20:10,20:35,Ramanattukara,Palazhi,10.8,290,UPI,Mini
+75,20:20,20:50,Airport,Thondayad,17.3,460,Cash,Prime
+76,20:30,21:00,Palayam,Mavoor Road,6.2,170,Card,Mini
+77,20:40,21:10,Medical College,Station,6.7,180,UPI,Auto
+78,20:50,21:20,Beach,Hilite Mall,8.6,240,Cash,Prime
+79,21:00,21:30,Kottuli,Ramanattukara,11.6,310,Card,Mini
+80,21:10,21:35,Thondayad,Beach,5.3,150,UPI,Mini
+81,21:20,21:50,Palazhi,Airport,16.8,440,Cash,Prime
+82,21:30,22:00,Station,Palayam,5.5,155,Card,Auto
+83,21:40,22:10,Hilite Mall,Medical College,7.8,215,UPI,Mini
+84,21:50,22:20,Ramanattukara,Kottuli,11,300,Cash,Mini
+85,22:00,22:30,Airport,Beach,18,490,Card,Prime
+86,22:10,22:35,Palayam,Thondayad,6.3,170,UPI,Mini
+87,22:20,22:50,Medical College,Palazhi,7.2,200,Cash,Mini
+88,22:30,23:00,Beach,Station,5.4,150,Card,Auto
+89,22:40,23:10,Mavoor Road,Hilite Mall,8,230,UPI,Prime
+90,22:50,23:20,Kottuli,Airport,17.1,460,Cash,Prime
+91,23:00,23:25,Thondayad,Beach,5.1,145,Card,Mini
+92,23:10,23:40,Palazhi,Ramanattukara,10.2,270,UPI,Mini
+93,23:20,23:50,Station,Medical College,6.6,180,Cash,Mini
+94,23:30,00:00,Hilite Mall,Palayam,7.5,210,Card,Mini
+95,23:40,00:10,Ramanattukara,Airport,17.4,470,UPI,Prime
+96,23:50,00:20,Airport,Kottuli,18.2,480,Cash,Prime
+97,00:00,00:25,Beach,Mavoor Road,5.3,150,Card,Mini
+98,00:10,00:40,Palayam,Station,6,165,UPI,Auto
+99,00:20,00:50,Medical College,Thondayad,7,200,Cash,Mini
+100,00:30,01:00,Mavoor Road,Hilite Mall,8.1,225,Card,Prime
+101,00:40,01:10,Kottuli,Beach,6,160,UPI,Mini
+102,00:50,01:20,Ramanattukara,Airport,18.5,490,Cash,Prime
+103,01:00,01:25,Thondayad,Palazhi,5.2,145,Card,Auto
+104,01:10,01:40,Palazhi,Medical College,7.4,210,UPI,Mini
+105,01:20,01:50,Beach,Kottuli,5.9,155,Cash,Mini
+106,01:30,02:00,Mavoor Road,Ramanattukara,12,330,Card,Prime
+107,01:40,02:10,Palayam,Thondayad,6.3,175,UPI,Mini
+108,01:50,02:20,Medical College,Palazhi,7.6,210,Cash,Mini
+109,02:00,02:30,Beach,Station,5.5,150,Card,Auto
+110,02:10,02:40,Kottuli,Hilite Mall,8.3,230,UPI,Prime
+111,02:20,02:50,Thondayad,Ramanattukara,11.5,310,Cash,Mini
+112,02:30,03:00,Palazhi,Beach,5.4,150,Card,Mini
+113,02:40,03:10,Station,Airport,16.8,440,UPI,Prime
+114,02:50,03:20,Hilite Mall,Palayam,5.7,155,Cash,Auto
+115,03:00,03:30,Ramanattukara,Medical College,7.9,215,Card,Mini
+116,03:10,03:40,Airport,Beach,18,490,Cash,Prime
+117,03:20,03:45,Palayam,Thondayad,6.1,170,UPI,Mini
+118,03:30,04:00,Medical College,Palazhi,7.3,200,Cash,Mini
+119,03:40,04:10,Beach,Station,5.2,150,Card,Auto
+120,03:50,04:20,Mavoor Road,Hilite Mall,8.4,230,UPI,Prime
+121,04:00,04:30,Kottuli,Ramanattukara,11.7,310,Cash,Mini
+122,04:10,04:35,Thondayad,Beach,5.3,150,Card,Mini
+123,04:20,04:50,Palazhi,Airport,16.5,440,UPI,Prime
+124,04:30,05:00,Station,Palayam,5.6,155,Cash,Auto
+125,04:40,05:10,Hilite Mall,Medical College,7.8,210,Card,Mini
+126,04:50,05:20,Ramanattukara,Kottuli,11.1,300,UPI,Mini
+127,05:00,05:30,Airport,Beach,18.2,490,Cash,Prime
+128,05:10,05:35,Palayam,Thondayad,6.4,170,Card,Mini
+129,05:20,05:50,Medical College,Palazhi,7.5,205,UPI,Mini
+130,05:30,06:00,Beach,Station,5.5,150,Cash,Auto
+131,05:40,06:10,Mavoor Road,Hilite Mall,8.2,230,Card,Prime
+132,05:50,06:20,Kottuli,Airport,17,460,UPI,Prime
+133,06:00,06:25,Thondayad,Beach,5.2,145,Cash,Mini
+134,06:10,06:40,Palazhi,Ramanattukara,10.5,280,Card,Mini
+135,06:20,06:50,Station,Medical College,6.7,180,UPI,Mini
+136,06:30,07:00,Hilite Mall,Palayam,7.9,215,Cash,Mini
+137,06:40,07:10,Ramanattukara,Airport,17.5,470,Card,Prime
+138,06:50,07:20,Airport,Kottuli,18,480,UPI,Prime
+139,07:00,07:30,Beach,Mavoor Road,5.4,150,Cash,Mini
+140,07:10,07:40,Palayam,Station,6.2,170,Card,Auto
+141,07:20,07:50,Medical College,Thondayad,7.4,200,UPI,Mini
+142,07:30,08:00,Mavoor Road,Hilite Mall,8.1,225,Cash,Prime
+143,07:40,08:10,Kottuli,Beach,6,160,Card,Mini
+144,07:50,08:20,Ramanattukara,Airport,18.3,490,UPI,Prime
+145,08:00,08:25,Thondayad,Palazhi,5.1,145,Cash,Auto
+146,08:10,08:40,Palazhi,Medical College,7.6,210,Card,Mini
+147,08:20,08:50,Beach,Kottuli,5.9,155,UPI,Mini
+148,08:30,09:00,Mavoor Road,Ramanattukara,12,330,Cash,Prime
+149,08:40,09:10,Palayam,Thondayad,6.3,175,Card,Mini
+150,08:50,09:20,Medical College,Palazhi,7.7,210,UPI,Mini
+151,09:00,09:30,Beach,Station,5.6,150,Cash,Auto
+152,09:10,09:40,Kottuli,Hilite Mall,8.5,230,Card,Prime
+153,09:20,09:50,Thondayad,Ramanattukara,11.8,310,UPI,Mini
+154,09:30,10:00,Palazhi,Beach,5.4,150,Cash,Mini
+155,09:40,10:10,Station,Airport,16.8,440,Card,Prime
+156,09:50,10:20,Hilite Mall,Palayam,5.7,155,UPI,Auto
+157,10:00,10:30,Ramanattukara,Medical College,7.9,215,Cash,Mini
+158,10:10,10:40,Airport,Thondayad,17.2,470,Card,Prime
+159,10:20,10:50,Palayam,Kottuli,6.1,170,UPI,Mini
+160,10:30,11:00,Medical College,Beach,7.5,210,Cash,Mini
+161,10:40,11:10,Beach,Hilite Mall,8.2,230,Card,Prime
+162,10:50,11:20,Mavoor Road,Airport,17.5,460,UPI,Prime
+163,11:00,11:25,Kottuli,Palayam,5.2,145,Cash,Mini
+164,11:10,11:40,Thondayad,Station,6.4,175,Card,Auto
+165,11:20,11:50,Palazhi,Medical College,7.8,215,UPI,Mini
+166,11:30,12:00,Station,Hilite Mall,8.1,225,Cash,Prime
+167,11:40,12:10,Beach,Ramanattukara,11.6,310,Card,Mini
+168,11:50,12:20,Mavoor Road,Airport,17,460,UPI,Prime
+169,12:00,12:25,Kottuli,Palazhi,5.3,150,Cash,Mini
+170,12:10,12:40,Thondayad,Medical College,7.5,210,Card,Mini
+171,12:20,12:50,Palazhi,Beach,5.8,155,UPI,Mini
+172,12:30,13:00,Station,Airport,16.5,440,Cash,Prime
+173,12:40,13:10,Hilite Mall,Palayam,5.6,155,Card,Auto
+174,12:50,13:20,Ramanattukara,Medical College,7.8,215,UPI,Mini
+175,13:00,13:30,Airport,Thondayad,17.2,470,Cash,Prime
+176,13:10,13:40,Palayam,Kottuli,6.2,170,Card,Mini
+177,13:20,13:50,Medical College,Beach,7.7,210,UPI,Mini
+178,13:30,14:00,Beach,Hilite Mall,8.3,230,Cash,Prime
+179,13:40,14:10,Mavoor Road,Airport,17.5,460,Card,Prime
+180,13:50,14:20,Kottuli,Palayam,5.1,145,UPI,Mini
+181,14:00,14:30,Thondayad,Station,6.5,175,Cash,Auto
+182,14:10,14:40,Palazhi,Medical College,7.9,215,Card,Mini
+183,14:20,14:50,Station,Beach,5.6,150,UPI,Mini
+184,14:30,15:00,Hilite Mall,Ramanattukara,11.2,300,Cash,Mini
+185,14:40,15:10,Ramanattukara,Airport,18,490,Card,Prime
+186,14:50,15:20,Airport,Kottuli,18.5,500,UPI,Prime
+187,15:00,15:30,Beach,Mavoor Road,5.4,150,Cash,Mini
+188,15:10,15:40,Palayam,Station,6,165,Card,Auto
+189,15:20,15:50,Medical College,Thondayad,7.1,205,UPI,Mini
+190,15:30,16:00,Mavoor Road,Hilite Mall,8.2,230,Cash,Prime
+191,15:40,16:10,Kottuli,Beach,6,160,Card,Mini
+192,15:50,16:20,Ramanattukara,Airport,18.3,490,UPI,Prime
+193,16:00,16:30,Thondayad,Palazhi,5.2,145,Cash,Auto
+194,16:10,16:40,Palazhi,Medical College,7.6,210,Card,Mini
+195,16:20,16:50,Beach,Kottuli,5.8,155,UPI,Mini
+196,16:30,17:00,Mavoor Road,Ramanattukara,12.2,330,Cash,Prime
+197,16:40,17:10,Palayam,Thondayad,6.4,175,Card,Mini
+198,16:50,17:20,Medical College,Palazhi,7.7,210,UPI,Mini
+199,17:00,17:30,Beach,Station,5.5,150,Cash,Auto
+200,17:10,17:40,Kottuli,Hilite Mall,8.3,230,Card,Prime
+201,17:20,17:50,Thondayad,Ramanattukara,11.5,310,UPI,Mini
+202,17:30,18:00,Palazhi,Beach,5.4,150,Cash,Mini
+203,17:40,18:10,Station,Airport,16.8,440,Card,Prime
+204,17:50,18:20,Hilite Mall,Palayam,5.7,155,UPI,Auto
